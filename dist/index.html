@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#263e32">
+  <meta name="description" content="Step into Sprouts and Lands, a free cozy pixel-art adventure by Mosslight Studio. Meet five colorful companions, discover magical lands, and reserve your adventure.">
+  <title>Sprouts and Lands | A Little Magic Awaits</title>
+  <link rel="icon" href="assets/favicon.png"><link rel="preload" href="assets/Minecraft.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/land-1.webp" as="image">
+  <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="adventure.css"><script defer src="app.js"></script><script defer src="adventure.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header" id="header">
+  <a class="brand" href="#home" aria-label="Sprouts and Lands home"><img src="assets/logo.webp" alt=""><span>SPROUTS<br><small>&amp; LANDS</small></span></a>
+  <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-controls="navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+  <nav id="navigation" aria-label="Main navigation">
+    <a href="#about">The game</a><a href="#companions">Companions</a><a href="#garden">Garden</a><a href="#lands">The lands</a><a href="#gameplay">Gameplay</a><a href="#booking" data-booking-tab="lookup">Find booking</a>
+    <a class="button nav-cta" href="#booking" data-booking-tab="reserve">Pre-book free</a>
+  </nav>
+  <div class="journey-meter" aria-hidden="true"><span id="journey-progress"></span></div>
+</header>
+<main id="main">
+<section id="home" class="hero" aria-label="Sprouts and Lands">
+  <div class="hero-land day" id="hero-day"></div><div class="hero-land night" id="hero-night"></div>
+  <div class="hero-wash"></div><div class="hero-light" aria-hidden="true"></div>
+  <div class="fireflies" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="hero-inner shell">
+    <div class="hero-content">
+      <p class="eyebrow hero-kicker"><span class="pixel-dot"></span> MOSSLIGHT STUDIO PRESENTS</p>
+      <img class="hero-logo" src="assets/logo.webp" alt="Sprouts and Lands official logo" fetchpriority="high">
+      <h1>Small sprouts.<br><em>Endless adventures.</em></h1>
+      <p class="hero-description">A little magic awaits in a world worth slowing down for. Make friends, nurture tiny seedlings, and discover the beauty of every little moment.</p>
+      <div class="hero-actions"><a class="button primary" href="#booking" data-booking-tab="reserve">Reserve your adventure</a><a class="button outline" href="#about">Explore the world</a></div>
+      <p class="hero-details"><span>FREE TO PLAY</span><b>·</b> FEB 24, 2027 <b>·</b> PC</p>
+    </div>
+    <div class="hero-cast-wrap">
+      <div class="hero-cast-label"><span>Choose a travel companion</span><span aria-hidden="true">✦</span></div>
+      <div class="hero-companions" aria-label="Choose a companion to meet">
+        <button data-hero-character="lily" class="hero-character" style="--i:0;--y:18px" aria-label="Meet Lily"><img src="assets/lily-front.webp" alt=""><span>Lily</span></button>
+        <button data-hero-character="bob" class="hero-character" style="--i:1;--y:4px" aria-label="Meet Bob"><img src="assets/bob-front.webp" alt=""><span>Bob</span></button>
+        <button data-hero-character="bat" class="hero-character" style="--i:2;--y:14px" aria-label="Meet Bat"><img src="assets/bat-front.webp" alt=""><span>Bat</span></button>
+        <button data-hero-character="honey" class="hero-character" style="--i:3;--y:-12px" aria-label="Meet Honey"><img src="assets/honey-front.webp" alt=""><span>Honey</span></button>
+        <button data-hero-character="twinkle" class="hero-character" style="--i:4;--y:-22px" aria-label="Meet Twinkle"><img src="assets/twinkle-front.webp" alt=""><span>Twinkle</span></button>
+      </div>
+    </div>
+  </div>
+  <div class="hero-bottom shell"><a class="scroll-indicator" href="#about"><span class="scroll-mouse"></span> Scroll to discover</a><div class="hero-tools"><button id="motion-toggle" class="scene-toggle motion-toggle" aria-pressed="false"><span aria-hidden="true">Ⅱ</span><span id="motion-label">Pause motion</span></button><button id="time-toggle" class="scene-toggle" aria-pressed="false"><span class="sun-mark">☀</span><span id="time-label">Visit at twilight</span></button></div></div>
+</section>
+<div class="game-strip">
+  <div><span>Release</span><strong>24 February 2027</strong></div><div><span>Genre</span><strong>Cozy Pixel-Art Adventure</strong></div><div><span>Platforms</span><strong>Steam &amp; Epic Games Store</strong></div><div><span>Play your way</span><strong>Single player · Free</strong></div>
+</div>
+<section id="about" class="paper section">
+  <div class="shell about-grid">
+    <div class="about-copy">
+      <p class="eyebrow"><span class="pixel-dot"></span> A COZY ADVENTURE</p>
+      <h2>It's the little things<br>that <em>grow into magic.</em></h2>
+      <p>In <strong>Sprouts and Lands</strong>, tiny sprouts hold big magic. Wander sunlit hills with five colorful companions, tend glowing seedlings and befriend the forest as you bring life back to quiet meadows.</p>
+      <p>No need to rush. Follow a winding trail, find a new friend, and watch your world bloom at your own pace.</p>
+      <a href="#companions" class="text-link">Meet your companions <span>›</span></a>
+      <div class="small-note"><img src="assets/honey-side.webp" alt="" loading="lazy"> <div><strong>Made for gentle moments.</strong><span>A free single-player journey by Mosslight Studio.</span></div></div>
+    </div>
+    <figure class="about-art">
+      <img class="main-art" src="assets/promo-1.webp" alt="Five companions nurturing seedlings in a forest at sunset" loading="lazy">
+      <img class="inset-art" src="assets/promo-4.webp" alt="Companions walking a winding path in lush hills" loading="lazy">
+      <figcaption>From the first little seed to a whole world of wonder.</figcaption>
+    </figure>
+  </div>
+</section>
+<section id="companions" class="section companions-section">
+  <div class="shell">
+    <div class="section-heading centered"><p class="eyebrow"><span class="pixel-dot"></span> THE COMPANION CAST <span class="pixel-dot"></span></p><h2>Five friends.<br><em>A world of possibilities.</em></h2><p>Choose a companion, explore their poses, and take them for a little stroll.</p></div>
+    <div class="companion-layout">
+      <div class="character-stage" id="character-stage" tabindex="0" aria-label="Companion scene. Use left and right arrow keys to stroll">
+        <div class="stage-meta"><span class="tag">COMPANION CAMP</span><span class="tag" id="stage-status">FRONT VIEW</span></div>
+        <div class="stage-glow" aria-hidden="true"></div>
+        <button id="stage-pet" class="pet-button" aria-label="Say hello to companion" title="Say hello">✦ Say hello</button>
+        <div id="companion-reaction" class="companion-reaction" role="status"></div>
+        <div class="stage-character" id="stage-character"><img id="companion-preview" src="assets/lily-front.webp" alt="Lily, Pink companion, front pose"></div>
+        <div class="stage-actions"><button class="mini-button" id="walk-left" aria-label="Walk left">‹</button><span>Take a stroll</span><button class="mini-button" id="walk-right" aria-label="Walk right">›</button></div>
+      </div>
+      <div class="character-info" id="character-info">
+        <p class="eyebrow" id="companion-type">PINK COMPANION</p>
+        <h3 id="companion-name">Lily</h3><p class="character-description" id="companion-description">A gentle little optimist who sees a reason to smile in every sprouting flower. A lovely friend for a slow, sunny adventure.</p>
+        <div class="pose-heading">Choose a pose</div>
+        <div class="pose-options" aria-label="Character poses">
+          <button class="pose active" data-pose="front" aria-pressed="true"><img src="assets/lily-front.webp" alt=""><span>Front</span></button>
+          <button class="pose" data-pose="side" aria-pressed="false"><img src="assets/lily-side.webp" alt=""><span>Side</span></button>
+          <button class="pose" data-pose="walk" aria-pressed="false"><img src="assets/lily-walk.webp" alt=""><span>Walk</span></button>
+        </div>
+      </div>
+    </div>
+    <div class="companion-roster" aria-label="Select companion">
+      <button class="roster active" data-character="lily" aria-pressed="true" style="--accent:#d4779f"><img src="assets/lily-front.webp" alt=""><span>Lily</span><small>Pink</small></button>
+      <button class="roster" data-character="bob" aria-pressed="false" style="--accent:#6cafd1"><img src="assets/bob-front.webp" alt=""><span>Bob</span><small>Light Blue</small></button>
+      <button class="roster" data-character="bat" aria-pressed="false" style="--accent:#766a9a"><img src="assets/bat-front.webp" alt=""><span>Bat</span><small>Black</small></button>
+      <button class="roster" data-character="honey" aria-pressed="false" style="--accent:#dbab48"><img src="assets/honey-front.webp" alt=""><span>Honey</span><small>Yellow</small></button>
+      <button class="roster" data-character="twinkle" aria-pressed="false" style="--accent:#a875c4"><img src="assets/twinkle-front.webp" alt=""><span>Twinkle</span><small>Rainbow</small></button>
+    </div>
+  </div>
+</section>
+<section id="features" class="paper section">
+  <div class="shell">
+    <div class="section-heading feature-heading"><div><p class="eyebrow"><span class="pixel-dot"></span> LITTLE JOYS, BIG DISCOVERIES</p><h2>A softer kind<br>of <em>adventure.</em></h2></div><p>Four simple reasons to lose track of time in a world full of little wonders.</p></div>
+    <div class="feature-grid">
+      <article class="feature feature-wide"><img src="assets/land-1.webp" alt="Sunlit pixel landscape with rolling hills" loading="lazy"><div class="feature-copy"><h3>Whimsical Pixel World</h3><p>Hand-crafted hills, winding streams, leafy trees and starry twilights.</p></div></article>
+      <article class="feature"><img src="assets/promo-3.webp" alt="Five colorful companions under a moonlit tree" loading="lazy"><div class="feature-copy"><h3>Charming Companion Cast</h3><p>Discover the joy of five wonderfully different little friends.</p></div></article>
+      <article class="feature"><img src="assets/promo-2.webp" alt="Companions around a giant sprout" loading="lazy"><div class="feature-copy"><h3>Grow &amp; Nurture</h3><p>Plant, water and care for flora. Watch small shoots become lively groves.</p></div></article>
+      <article class="feature feature-wide"><img src="assets/land-4.webp" alt="Quiet lake and willow at twilight" loading="lazy"><div class="feature-copy"><h3>Relaxed Exploration</h3><p>Follow open trails and find hidden wonders, one peaceful step at a time.</p></div></article>
+    </div>
+  </div>
+</section>
+<section id="garden" class="section garden-section">
+  <div class="shell">
+    <div class="garden-intro">
+      <div><p class="eyebrow"><span class="pixel-dot"></span> INTERACTIVE WEBSITE MINI-GARDEN</p><h2>Grow a little <em>magic.</em></h2></div>
+      <p>Pick a seed, plant it in a plot, then water it twice. Care for three seedlings and earn your Gardener Star. Your garden is saved in this browser.</p>
+    </div>
+    <div class="garden-board">
+      <div class="garden-scene">
+        <div class="garden-sky"></div><div class="garden-motes" aria-hidden="true"></div>
+        <div class="garden-hud"><div class="garden-avatar"><img id="garden-avatar" src="assets/lily-front.webp" alt=""><div><strong id="garden-friend">Lily’s garden</strong><span>Choose any companion above</span></div></div><div class="garden-goal"><img src="assets/icon-star.webp" alt=""><div><strong id="garden-goal">0 / 3 blooming</strong><span id="garden-rank">Keep tending!</span></div></div></div>
+        <div class="garden-plots" aria-label="Three garden plots">
+          <button class="garden-plot" data-plot="0" aria-label="Plot 1, empty"><span class="plant-icon"><img src="assets/icon-seedbag.webp" alt=""></span><span class="soil"></span><span class="plot-label">Plant here</span><span class="plot-water" aria-hidden="true"></span></button>
+          <button class="garden-plot" data-plot="1" aria-label="Plot 2, empty"><span class="plant-icon"><img src="assets/icon-seedbag.webp" alt=""></span><span class="soil"></span><span class="plot-label">Plant here</span><span class="plot-water" aria-hidden="true"></span></button>
+          <button class="garden-plot" data-plot="2" aria-label="Plot 3, empty"><span class="plant-icon"><img src="assets/icon-seedbag.webp" alt=""></span><span class="soil"></span><span class="plot-label">Plant here</span><span class="plot-water" aria-hidden="true"></span></button>
+        </div>
+        <div class="garden-status" id="garden-status" role="status">Select a seed, then tap an empty plot.</div>
+      </div>
+      <div class="garden-controls">
+        <div class="garden-tools" role="group" aria-label="Select seed or watering tool">
+          <button class="garden-tool active" data-tool="goldseed" aria-pressed="true"><img src="assets/icon-goldseed.webp" alt=""><span>Sun seed</span></button>
+          <button class="garden-tool" data-tool="bulb" aria-pressed="false"><img src="assets/icon-bulb.webp" alt=""><span>Moon bulb</span></button>
+          <button class="garden-tool" data-tool="seedbag" aria-pressed="false"><img src="assets/icon-seedbag.webp" alt=""><span>Meadow seed</span></button>
+          <button class="garden-tool watering" data-tool="water" aria-pressed="false"><img src="assets/icon-water.webp" alt=""><span>Water</span></button>
+        </div>
+        <div class="garden-quest"><div><strong id="garden-quest-text">Sprout 3 seedlings</strong><div class="garden-progress" role="progressbar" aria-label="Gardening progress" aria-valuemin="0" aria-valuemax="3" aria-valuenow="0"><span id="garden-progress-fill"></span></div></div><button id="garden-reset" class="button ghost" type="button">Reset garden</button></div>
+      </div>
+    </div>
+    <p class="garden-note">A little interactive website experience inspired by the supplied artwork — not a playable demo of the full game.</p>
+  </div>
+</section>
+<section id="lands" class="section lands-section">
+  <div class="shell">
+    <div class="section-heading centered light"><p class="eyebrow"><span class="pixel-dot"></span> A WORLD WORTH WANDERING <span class="pixel-dot"></span></p><h2>Find your <em>little corner</em><br>of the world.</h2><p>From morning meadows to moonlit woodland, every view tells its own story.</p></div>
+    <div class="land-view">
+      <img id="land-image" src="assets/land-1.webp" alt="Sunlit meadow and stream" loading="lazy">
+      <div class="land-shade"></div><div class="land-sparkles" aria-hidden="true"></div><button class="land-discovery" id="land-discovery" aria-label="Collect a discovery stamp for this environment"><img src="assets/icon-map.webp" alt=""><span id="land-discovery-text">Collect meadow stamp</span></button>
+      <div class="land-label"><span id="land-count">01 / 04</span><h3 id="land-name">Sunlit Meadow</h3><p id="land-description">A bright, welcoming place where a winding stream carries you toward rolling green hills.</p></div>
+      <div class="land-controls"><button class="mini-button" id="land-prev" aria-label="Previous environment">‹</button><button class="mini-button" id="land-next" aria-label="Next environment">›</button></div>
+    </div>
+    <div class="land-thumbnails" aria-label="Choose environment">
+      <button class="land-thumb active" data-land="0" aria-pressed="true"><img src="assets/land-1.webp" alt=""><span>Sunlit Meadow</span></button>
+      <button class="land-thumb" data-land="1" aria-pressed="false"><img src="assets/land-2.webp" alt=""><span>Lanternwood</span></button>
+      <button class="land-thumb" data-land="2" aria-pressed="false"><img src="assets/land-3.webp" alt=""><span>Windmill Valley</span></button>
+      <button class="land-thumb" data-land="3" aria-pressed="false"><img src="assets/land-4.webp" alt=""><span>Willowmere</span></button>
+    </div>
+    <div class="journal-strip">
+      <div class="journal-copy"><img src="assets/icon-backpack.webp" alt=""><div><h3>Explorer's journal</h3><p id="journal-status" role="status">Collect a stamp in each of the four lands.</p></div></div>
+      <div class="journal-stamps" aria-label="Collected environment stamps">
+        <button class="journal-stamp" data-journal-land="0" aria-label="Visit Sunlit Meadow"><img src="assets/land-1.webp" alt=""><span>Meadow</span></button>
+        <button class="journal-stamp" data-journal-land="1" aria-label="Visit Lanternwood"><img src="assets/land-2.webp" alt=""><span>Forest</span></button>
+        <button class="journal-stamp" data-journal-land="2" aria-label="Visit Windmill Valley"><img src="assets/land-3.webp" alt=""><span>Valley</span></button>
+        <button class="journal-stamp" data-journal-land="3" aria-label="Visit Willowmere"><img src="assets/land-4.webp" alt=""><span>Lake</span></button>
+      </div>
+      <div class="journal-count"><strong id="journal-count">0/4</strong><span>Discovered</span><button id="journal-download" class="button primary" hidden>Save explorer badge</button></div>
+    </div>
+  </div>
+</section>
+<section id="gameplay" class="paper section gameplay-section">
+  <div class="shell">
+    <div class="section-heading feature-heading"><div><p class="eyebrow"><span class="pixel-dot"></span> A GLIMPSE OF THE GAME</p><h2>Little moments.<br><em>Real magic.</em></h2></div><p>Take a closer look at the world, tending seedlings, and the comforting rhythm of everyday adventures. Select a screenshot to expand it.</p></div>
+    <div class="gameplay-grid">
+      <button class="shot" data-shot="0" aria-label="Expand gameplay screenshot 1"><div class="shot-frame"><img src="assets/gameplay-1.webp" alt="Gameplay showing companions, crops, and garden paths" loading="lazy"><span class="expand">⤢</span></div><span>Meadow days</span></button>
+      <button class="shot" data-shot="1" aria-label="Expand gameplay screenshot 2"><div class="shot-frame"><img src="assets/gameplay-2.webp" alt="Gameplay showing seed selection and planted crops" loading="lazy"><span class="expand">⤢</span></div><span>Plant &amp; grow</span></button>
+      <button class="shot" data-shot="2" aria-label="Expand gameplay screenshot 3"><div class="shot-frame"><img src="assets/gameplay-3.webp" alt="Gameplay showing a magical forest at night" loading="lazy"><span class="expand">⤢</span></div><span>Moonlit magic</span></button>
+      <button class="shot" data-shot="3" aria-label="Expand gameplay screenshot 4"><div class="shot-frame"><img src="assets/gameplay-4.webp" alt="Gameplay showing a bright farm and windmill" loading="lazy"><span class="expand">⤢</span></div><span>Everyday wonders</span></button>
+    </div>
+  </div>
+</section>
+<section id="release" class="release-section">
+  <div class="release-overlay"></div><div class="shell release-inner">
+    <div><p class="eyebrow"><span class="pixel-dot"></span> THE ADVENTURE IS ALMOST HERE</p><h2>Good things<br><em>take time to grow.</em></h2><p>Releasing <strong>24 February 2027 · 3:30 PM IST</strong><br>Steam &amp; Epic Games Store · Free to play</p></div>
+    <div class="countdown-wrap"><p id="countdown-message">Counting down to your next adventure</p><div class="countdown" aria-label="Time until release"><div><strong id="days">--</strong><span>Days</span></div><div><strong id="hours">--</strong><span>Hours</span></div><div><strong id="minutes">--</strong><span>Minutes</span></div><div><strong id="seconds">--</strong><span>Seconds</span></div></div><a class="button primary" href="#booking" data-booking-tab="reserve">Save your spot — free</a></div>
+  </div>
+</section>
+<section id="booking" class="paper section booking-section">
+  <div class="shell booking-layout">
+    <div class="ticket-copy"><p class="eyebrow"><span class="pixel-dot"></span> YOUR ADVENTURE STARTS HERE</p><h2>A little ticket<br>to a <em>big world.</em></h2><p>Reserve your free copy of Sprouts and Lands. Your personal adventure pass will be waiting right here whenever you return.</p><div class="ticket-art"><img src="assets/promo-4.webp" alt="All five companions setting out for an adventure" loading="lazy"><div><strong>ADVENTURE PASS</strong><span>24 FEB 2027 · FREE</span></div></div><p class="local-note">This is a simulated pre-booking. No payment or email delivery. Your pass is saved in this browser on this device.</p></div>
+    <div class="booking-card">
+      <div class="booking-tabs" role="tablist" aria-label="Booking options"><button role="tab" id="reserve-tab" aria-selected="true" aria-controls="reserve-panel" data-tab="reserve">Pre-book</button><button role="tab" id="lookup-tab" aria-selected="false" aria-controls="lookup-panel" data-tab="lookup">Find my booking</button></div>
+      <div role="tabpanel" id="reserve-panel" aria-labelledby="reserve-tab">
+        <h3>Reserve your adventure</h3><p>All good things begin with a little sprout.</p>
+        <form id="booking-form" novalidate>
+          <label for="full-name">Full name</label><input id="full-name" name="name" autocomplete="name" placeholder="Your name" maxlength="100" required aria-describedby="name-error"><span class="field-error" id="name-error"></span>
+          <label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" maxlength="254" required aria-describedby="email-error"><span class="field-error" id="email-error"></span>
+          <fieldset><legend>Preferred platform</legend><div class="platform-options"><label class="platform"><input type="radio" name="platform" value="Steam" required><span>Steam</span></label><label class="platform"><input type="radio" name="platform" value="Epic Games Store" required><span>Epic Games Store</span></label></div><span class="field-error" id="platform-error"></span></fieldset>
+          <p class="field-error" id="booking-error" role="alert"></p><button class="button primary full" id="book-btn" type="submit">Get my free adventure pass</button>
+        </form>
+      </div>
+      <div role="tabpanel" id="lookup-panel" aria-labelledby="lookup-tab" hidden>
+        <h3>Find your adventure pass</h3><p>Enter the reference ID from your confirmation. Use the same browser and device you booked on.</p>
+        <form id="lookup-form" novalidate><label for="lookup-id">Booking reference ID</label><input id="lookup-id" placeholder="SL-XXXXXXXX" autocomplete="off" maxlength="40" required aria-describedby="lookup-error"><p class="field-error" id="lookup-error" role="alert"></p><button class="button primary full" type="submit">Find my booking</button></form>
+      </div>
+      <div id="confirmation" hidden aria-live="polite">
+        <img class="ticket-mascot" src="assets/twinkle-front.webp" alt="">
+        <p class="eyebrow">YOUR ADVENTURE PASS</p><h3 id="confirmation-title">You're all set!</h3><p id="confirmation-message">A little magic is on its way. Your booking is saved.</p>
+        <div class="reference"><span>Booking reference</span><strong id="confirmation-id"></strong><button id="copy-id" class="copy-button" type="button">Copy ID</button></div>
+        <dl class="booking-details"><div><dt>Explorer</dt><dd id="confirmation-name"></dd></div><div><dt>Email</dt><dd id="confirmation-email"></dd></div><div><dt>Platform</dt><dd id="confirmation-platform"></dd></div><div><dt>Booked</dt><dd id="confirmation-date"></dd></div><div><dt>Release</dt><dd>24 Feb 2027, 3:30 PM IST</dd></div><div><dt>Price</dt><dd>Free</dd></div></dl>
+        <p id="copy-status" class="copy-status" role="status"></p><div class="receipt-actions"><button id="download-pass" class="button primary" type="button">Download pass</button><button id="reset-booking" class="button ghost" type="button">Back</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="footer"><div class="shell footer-grid"><div class="footer-brand"><img src="assets/logo.webp" alt="Sprouts and Lands"><p>Little sprouts. Big magic.<br>Made by Mosslight Studio.</p></div><div><h3>Explore</h3><a href="#about">The game</a><a href="#companions">Companions</a><a href="#features">Features</a><a href="#garden">Mini-garden</a><a href="#lands">The lands</a><a href="#gameplay">Gameplay</a></div><div><h3>Your adventure</h3><a href="#booking" data-booking-tab="reserve">Pre-book free</a><a href="#booking" data-booking-tab="lookup">Find my booking</a><p>Steam · Epic Games Store<br>24 Feb 2027 · 3:30 PM IST</p></div><div><h3>Stay in the loop</h3><p>Social channels<br>Coming soon</p><a href="#home" class="back-top">Back to top ↑</a></div></div><div class="shell footer-bottom"><span>© 2027 Mosslight Studio. All rights reserved.</span><span>Fictional game · Promotional challenge website</span></div></footer>
+<dialog class="lightbox" id="lightbox" aria-label="Gameplay screenshot viewer"><div class="lightbox-top"><div><strong id="lightbox-title">Meadow days</strong><span id="lightbox-counter">1 / 4</span></div><button id="lightbox-close" class="mini-button" aria-label="Close gallery">×</button></div><div class="lightbox-main"><button id="shot-prev" class="mini-button" aria-label="Previous screenshot">‹</button><img id="lightbox-image" src="assets/gameplay-1.webp" alt="Gameplay screenshot"><button id="shot-next" class="mini-button" aria-label="Next screenshot">›</button></div><div class="lightbox-thumbs" aria-label="Select gameplay screenshot"></div></dialog>
+</body>
+</html>
